@@ -13,8 +13,8 @@
     "@vercel/otel": "^1.10.0",
     "autoprefixer": "^10.4.20",
     "mercadopago": "^2.0.15",
-    "next": "15.0.0-canary.192",
-    "postcss": "^8.4.47",
+    "next": "15.5.29",
+    "postcss": "^8.5.23",
     "react": "19.0.0-rc-e4953922-20240919",
     "react-dom": "19.0.0-rc-e4953922-20240919",
     "tailwindcss": "^3.4.12"
